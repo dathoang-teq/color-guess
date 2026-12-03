@@ -49,6 +49,15 @@ const Home: FC = () => {
         <button
           className="rounded bg-gray-600 px-4 py-2 text-white"
           onClick={() => {
+            navigate("/pll-regconization");
+          }}
+        >
+          PLL recognition
+        </button>
+
+        <button
+          className="rounded bg-gray-600 px-4 py-2 text-white"
+          onClick={() => {
             navigate("/quizz");
           }}
         >
