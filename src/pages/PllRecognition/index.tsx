@@ -12,7 +12,7 @@ const PllRecognition: FC = () => {
         {PLL_RECOGNITION_TITLE}
       </h1>
 
-      <div className="h-full overflow-auto scroll-auto">
+      <div className="h-[calc(100vh-200px)] overflow-auto scroll-auto md:h-[calc(100vh-350px)]">
         {PLL_RECOGNITION_SECTIONS.map((section) => (
           <section key={section.title} className="mb-10">
             <h2 className="mb-4 text-2xl font-bold text-blue-800">
