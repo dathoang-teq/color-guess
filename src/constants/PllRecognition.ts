@@ -8,11 +8,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
     cases: [
       {
         title: "Case 1",
-        points: [
-          "a headline",
-          "a pair",
-          "have checkerboard pattern (4) of headlines",
-        ],
+        points: ["`a headline` with checkerboard pattern (4)", "a pair"],
       },
       {
         title: "Case 2",
@@ -20,13 +16,16 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       },
       {
         title: "Case 3",
-        points: ["a pair", "book-ends", "an opposite color pair in the middle"],
+        points: [
+          "`book-ends` with connected pair",
+          "a pair have opposite color in the middle",
+        ],
       },
       {
         title: "Case 4",
         points: [
+          "book-ends",
           "block 2x2",
-          "have book-ends",
           "a or b: use opposite headlines to recognize",
         ],
       },
@@ -37,7 +36,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
     cases: [
       {
         title: "Case 1",
-        points: ["a headline", "a pair", "no checkerboard pattern (4)"],
+        points: ["a headline", "a pair", "NO checkerboard pattern (4)"],
       },
       {
         title: "Case 2",
@@ -45,7 +44,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       },
       {
         title: "Case 3",
-        points: ["a 2x1 block", "book-ends"],
+        points: ["book-ends", "2x1 block"],
       },
       {
         title: "Case 4",
@@ -79,6 +78,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
           "book-ends",
           "a 2x1 block connected to book-end",
           "2 adjacent pairs in the middle",
+          "the pair is close to pair that have opposite color",
         ],
       },
       {
@@ -87,7 +87,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
           "book-ends",
           "2x1 pair",
           "opposite color headline is a headline",
-          "opposite color headline and adjacent pair are on 2 sides",
+          "the pair is close to pair that have opposite color",
         ],
       },
     ],
@@ -122,11 +122,11 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       },
       {
         title: "Case 2",
-        points: ["block 2x1", "and then nothing"],
+        points: ["block 2x1", "and then nothing (no headline and book-ends)"],
       },
       {
         title: "Case 3",
-        points: ["no book-ends", "checkerboard in middle (4)"],
+        points: ["no book-ends", "2x2 block checkerboard in middle (4)"],
       },
     ],
   },
