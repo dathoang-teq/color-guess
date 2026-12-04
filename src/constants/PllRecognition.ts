@@ -58,7 +58,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
     ],
   },
   {
-    title: "Gb, Gd",
+    title: "Gb, Gd perm",
     cases: [
       {
         title: "Case 1",
@@ -96,7 +96,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
     ],
   },
   {
-    title: "R",
+    title: "R perm",
     cases: [
       {
         title: "Case 1",
