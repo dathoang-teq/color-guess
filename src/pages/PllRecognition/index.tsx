@@ -7,7 +7,7 @@ import {
 
 const PllRecognition: FC = () => {
   return (
-    <div className="-m-4 h-[calc(100vh-132px)] overflow-hidden md:h-[calc(100vh-20rem)]">
+    <div className="-m-4 h-[calc(100vh-132px)] overflow-hidden md:m-0 md:h-[calc(100vh-20rem)]">
       <h1 className="mb-8 text-center text-3xl font-bold">
         {PLL_RECOGNITION_TITLE}
       </h1>
