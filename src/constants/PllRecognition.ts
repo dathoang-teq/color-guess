@@ -8,7 +8,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
     cases: [
       {
         title: "Case 1",
-        points: ["`a headline` with checkerboard pattern (4)", "a pair"],
+        points: ["'a headline' with checkerboard pattern (4)", "a pair"],
       },
       {
         title: "Case 2",
@@ -17,7 +17,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       {
         title: "Case 3",
         points: [
-          "`book-ends` with connected pair",
+          "'book-ends' with connected pair",
           "a pair have opposite color in the middle",
         ],
       },
@@ -63,18 +63,18 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       {
         title: "Case 1",
         points: [
-          "`headline` with opposite color in the middle",
+          "'headline' with opposite color in the middle",
           "checkerboard except one in the middle corner",
           "opposite to headline is a pair",
-          "`the main pair` is close to pair that have opposite color",
+          "'the main pair' is close to pair that have opposite color",
         ],
       },
       {
         title: "Case 2",
         points: [
-          "a headline with opposite middle color edge",
+          "'headline' with opposite middle color edge",
           "adjacent pair",
-          "`the main pair` is close to pair that have opposite color",
+          "'the main pair' is close to pair that have opposite color",
         ],
       },
       {
@@ -91,7 +91,39 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
           "book-ends",
           "2x1 pair",
           "opposite color headline is a headline",
-          "the pair is close to pair that have opposite color",
+        ],
+      },
+    ],
+  },
+  {
+    title: "R",
+    cases: [
+      {
+        title: "Case 1",
+        points: [
+          "'headline' with connect 2x1 pair",
+          "other edge and corner is different color",
+        ],
+      },
+      {
+        title: "Case 2",
+        points: [
+          "'headline' with opposite middle color edge",
+          "5 sticker checker board pattern",
+        ],
+      },
+      {
+        title: "Case 3",
+        points: [
+          "book-ends",
+          "checkerboard pattern (3) connect to reverse headline",
+        ],
+      },
+      {
+        title: "Case 4",
+        points: [
+          "book-ends with 2x1 pair connected",
+          "other pair are adjacent",
         ],
       },
     ],
