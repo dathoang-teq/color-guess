@@ -63,14 +63,19 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       {
         title: "Case 1",
         points: [
-          "a headline",
-          "checkerboard except middle corner",
+          "`headline` with opposite color in the middle",
+          "checkerboard except one in the middle corner",
           "opposite to headline is a pair",
+          "`the main pair` is close to pair that have opposite color",
         ],
       },
       {
         title: "Case 2",
-        points: ["a headline with opposite middle color edge", "adjacent pair"],
+        points: [
+          "a headline with opposite middle color edge",
+          "adjacent pair",
+          "`the main pair` is close to pair that have opposite color",
+        ],
       },
       {
         title: "Case 3",
@@ -78,7 +83,6 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
           "book-ends",
           "a 2x1 block connected to book-end",
           "2 adjacent pairs in the middle",
-          "the pair is close to pair that have opposite color",
         ],
       },
       {
