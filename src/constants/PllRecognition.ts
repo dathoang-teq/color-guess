@@ -107,10 +107,7 @@ export const PLL_RECOGNITION_SECTIONS: PllSection[] = [
       },
       {
         title: "Case 2",
-        points: [
-          "'headline' with opposite middle color edge",
-          "5 sticker checker board pattern",
-        ],
+        points: ["headline", "5 sticker checker board pattern"],
       },
       {
         title: "Case 3",
